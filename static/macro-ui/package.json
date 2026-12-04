@@ -9,14 +9,14 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@forge/bridge": "^7.2.1",
+    "@forge/bridge": "^7.4.0",
     "@secure-sections/shared": "*",
-    "@tiptap/core": "^3.32.2",
-    "@tiptap/extension-table": "^3.32.2",
+    "@tiptap/core": "^3.35.1",
+    "@tiptap/extension-table": "^3.35.1",
     "@tiptap/pm": "^3.32.2",
-    "@tiptap/react": "^3.32.2",
-    "@tiptap/starter-kit": "^3.32.2",
-    "prosemirror-view": "^1.42.9",
+    "@tiptap/react": "^3.35.1",
+    "@tiptap/starter-kit": "^3.35.1",
+    "prosemirror-view": "^1.44.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

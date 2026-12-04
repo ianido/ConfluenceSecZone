@@ -30,8 +30,8 @@
     "check:branch": "node scripts/check-branch-name.mjs"
   },
   "dependencies": {
-    "@forge/api": "^8.4.0",
-    "@forge/kvs": "^2.1.1",
+    "@forge/api": "^8.5.1",
+    "@forge/kvs": "^2.1.3",
     "@forge/resolver": "^2.0.2",
     "@secure-sections/shared": "*"
   },
